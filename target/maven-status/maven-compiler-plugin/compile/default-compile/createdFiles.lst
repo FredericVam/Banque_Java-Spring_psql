@@ -1,0 +1,12 @@
+com\example\habilitations\config\DataInitializer.class
+com\example\habilitations\repository\UserRepository.class
+com\example\habilitations\repository\RoleRepository.class
+com\example\habilitations\dto\CreateUserRequest.class
+com\example\habilitations\dto\AssignRoleRequest.class
+com\example\habilitations\HabilitationsApplication.class
+com\example\habilitations\controller\UserController.class
+com\example\habilitations\controller\ApiExceptionHandler.class
+com\example\habilitations\config\SecurityConfig.class
+com\example\habilitations\entity\UserEntity.class
+com\example\habilitations\entity\Role.class
+com\example\habilitations\service\UserService.class

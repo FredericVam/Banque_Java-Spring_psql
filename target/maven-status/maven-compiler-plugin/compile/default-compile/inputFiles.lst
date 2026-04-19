@@ -1,0 +1,12 @@
+C:\Users\User\Desktop\Professionnel\BPCE\bpce-EDS-ps\src\main\java\com\example\habilitations\config\DataInitializer.java
+C:\Users\User\Desktop\Professionnel\BPCE\bpce-EDS-ps\src\main\java\com\example\habilitations\config\SecurityConfig.java
+C:\Users\User\Desktop\Professionnel\BPCE\bpce-EDS-ps\src\main\java\com\example\habilitations\controller\ApiExceptionHandler.java
+C:\Users\User\Desktop\Professionnel\BPCE\bpce-EDS-ps\src\main\java\com\example\habilitations\controller\UserController.java
+C:\Users\User\Desktop\Professionnel\BPCE\bpce-EDS-ps\src\main\java\com\example\habilitations\dto\AssignRoleRequest.java
+C:\Users\User\Desktop\Professionnel\BPCE\bpce-EDS-ps\src\main\java\com\example\habilitations\dto\CreateUserRequest.java
+C:\Users\User\Desktop\Professionnel\BPCE\bpce-EDS-ps\src\main\java\com\example\habilitations\entity\Role.java
+C:\Users\User\Desktop\Professionnel\BPCE\bpce-EDS-ps\src\main\java\com\example\habilitations\entity\UserEntity.java
+C:\Users\User\Desktop\Professionnel\BPCE\bpce-EDS-ps\src\main\java\com\example\habilitations\HabilitationsApplication.java
+C:\Users\User\Desktop\Professionnel\BPCE\bpce-EDS-ps\src\main\java\com\example\habilitations\repository\RoleRepository.java
+C:\Users\User\Desktop\Professionnel\BPCE\bpce-EDS-ps\src\main\java\com\example\habilitations\repository\UserRepository.java
+C:\Users\User\Desktop\Professionnel\BPCE\bpce-EDS-ps\src\main\java\com\example\habilitations\service\UserService.java

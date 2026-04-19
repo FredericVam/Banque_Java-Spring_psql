@@ -1,0 +1,21 @@
+dn: dc=example,dc=com
+objectClass: top
+objectClass: domain
+
+dn: ou=people,dc=example,dc=com
+objectClass: organizationalUnit
+ou: people
+
+dn: uid=admin,ou=people,dc=example,dc=com
+objectClass: inetOrgPerson
+uid: admin
+sn: Admin
+cn: Admin
+userPassword: admin123
+
+dn: uid=user,ou=people,dc=example,dc=com
+objectClass: inetOrgPerson
+uid: user
+sn: User
+cn: User
+userPassword: user123
