@@ -2,7 +2,7 @@
 
 Ce projet illustre un mini backend proche d'un besoin d'entreprise dans le domaine **gestion d'identité / habilitations**.
 
-## Fonctionnalités
+## Fonctionnalités 
 
 - création d'un utilisateur
 - consultation des utilisateurs
