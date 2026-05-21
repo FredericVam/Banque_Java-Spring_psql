@@ -47,8 +47,8 @@ Dans le terminal PowerShell de VS Code :
 
 ```powershell
 $env:DB_URL="jdbc:postgresql://localhost:5432/habilitationsdb"
-$env:DB_USERNAME="ton_user"
-$env:DB_PASSWORD="ton_mot_de_passe"
+$env:DB_USERNAME="exemple_user"
+$env:DB_PASSWORD="exemple_mot_de_passe"
 mvn spring-boot:run
 ```
 
@@ -56,8 +56,8 @@ Dans l'invite de commandes (cmd) :
 
 ```cmd
 set DB_URL=jdbc:postgresql://localhost:5432/habilitationsdb
-set DB_USERNAME=ton_user
-set DB_PASSWORD=ton_mot_de_passe
+set DB_USERNAME=exemple_user
+set DB_PASSWORD=exemple_mot_de_passe
 mvn spring-boot:run
 ```
 
@@ -87,8 +87,8 @@ POST /api/users
 Content-Type: application/json
 
 {
-  "username": "alice",
-  "email": "alice@example.com"
+  "username": "jean",
+  "email": "jean@example.com"
 }
 ```
 
@@ -122,7 +122,7 @@ curl -u admin:admin123 http://localhost:8080/api/users
 ```
 
 ```bash
-curl -u admin:admin123 -X POST http://localhost:8080/api/users -H "Content-Type: application/json" -d "{\"username\":\"alice\",\"email\":\"alice@example.com\"}"
+curl -u admin:admin123 -X POST http://localhost:8080/api/users -H "Content-Type: application/json" -d "{\"username\":\"jean\",\"email\":\"jean@example.com\"}"
 ```
 
 ## Ce que ce projet montre en entretien
